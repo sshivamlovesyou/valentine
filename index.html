@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Sexy Valentine 😘</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: linear-gradient(135deg, #ff4e8a, #ff004c);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        text-align: center;
+        color: white;
+        overflow: hidden;
+    }
+
+    .card {
+        background: rgba(255, 255, 255, 0.15);
+        padding: 30px;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        width: 90%;
+        max-width: 350px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        animation: fadeIn 1.5s ease;
+    }
+
+    h1 {
+        font-size: 24px;
+        margin-bottom: 15px;
+    }
+
+    p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    button {
+        margin-top: 20px;
+        padding: 12px 25px;
+        border: none;
+        border-radius: 30px;
+        background: white;
+        color: #ff004c;
+        font-weight: bold;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #ffe6ef;
+        transform: scale(1.05);
+    }
+
+    .hidden-message {
+        margin-top: 20px;
+        display: none;
+        animation: fadeIn 1s ease;
+    }
+
+    .heart {
+        position: absolute;
+        color: pink;
+        animation: float 6s infinite ease-in;
+        font-size: 20px;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes float {
+        0% { transform: translateY(100vh); opacity: 0; }
+        50% { opacity: 1; }
+        100% { transform: translateY(-10vh); opacity: 0; }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>Happy Valentine’s Day, Baby 😘</h1>
+    <p>
+        Hii Bitch;
+        i am your pookie speaking.
+        On this auspicious occassion of 
+        Valentine's day, i just want to remind 
+        you how much i really love you.
+        When i first met you, i reaised what the
+        word beautiful means. i saw you and the 
+        world stopped looking same without you.
+        The world was no more beautiful. 
+        
+        Baby i am immature, stupid, careless, coward,
+        i am filled with stupid shits and i am not even 
+        as half as good you. Even so i want you, i love you,
+        i miss you, i dont want to argue with you no more,
+        i want us to be the same we were before. Please baby, 
+        it hurts me so much seeing you get distant from me.
+        This Valentine i want us to have a new beggining, 
+        a new beggining filled with love, adventure,
+        romance. can you please accept my request.
+    </p>
+
+    <button onclick="revealLove()">Tap Me If You Accept my Valentine</button>
+
+    <div class="hidden-message" id="secret">
+        <p>
+            Thankyou so much my babygirl
+            My sweetest addiction…  
+            And from tonight, we shall have a new jpurney
+            I plan to prove just how much I adore you,
+            how much i love you, how much i want to fuck you.
+            love from your pookie and your cutie, to my kitten And
+            pomegranant and melons and juicy lips
+        </p>
+    </div>
+</div>
+
+<script>
+function revealLove() {
+    document.getElementById("secret").style.display = "block";
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "💖";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(heart);
+
+    setTimeout(() => {
+        heart.remove();
+    }, 6000);
+}
+
+setInterval(createHeart, 500);
+</script>
+
+</body>
+</html>
